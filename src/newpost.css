@@ -1,0 +1,37 @@
+.newpost_content {
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+  margin: 20px 0;
+}
+
+.newpost_content input,
+.newpost_content textarea {
+  display: block;
+  width: 100%;
+  margin-bottom: 12px;
+  padding: 10px;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.newpost_content textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.creator_button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.creator_button:hover {
+  background-color: #0056b3;
+}

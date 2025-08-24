@@ -1,38 +1,49 @@
 .App {
+  width: 60%;
+  margin: 0 auto;
+  font-family: Arial, sans-serif;
+}
+
+.blog_title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin: 20px 0;
   text-align: center;
+  color: #333;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.app_posts {
+  margin-top: 20px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.post_card {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  padding: 15px;
+  background-color: #fff;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.post_card img {
+  max-width: 100%;
+  border-radius: 6px;
+  margin-bottom: 10px;
 }
 
-.App-link {
-  color: #61dafb;
+.post_card h2 {
+  font-size: 1.5rem;
+  margin: 10px 0;
+  color: #444;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.post_card p {
+  font-size: 1rem;
+  color: #555;
+}
+
+.post_creator {
+  font-size: 0.9rem;
+  color: #777;
+  margin-top: 10px;
+  text-align: right;
 }
